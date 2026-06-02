@@ -1,0 +1,6 @@
+{
+  "name": "MaMa Holding Pilotage",
+  "description": "Portail sécurisé de pilotage, de suivi budgétaire, de gestion des risques et d'automatisation des rapports hebdomadaires par IA pour les pôles technique et informatique de MAMA HOLDING S.A.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
